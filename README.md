@@ -5,6 +5,18 @@
 
 ## 1. Project Overview
 
+## 📊 Project Highlights
+
+- **3 Financial Years:** Comparative analysis covering FY 2022–23, FY 2023–24 and FY 2024–25.
+- **8 Financial Ratios:** Profitability, liquidity, solvency and efficiency analysis.
+- **218 Live Excel Formulas:** Formula-driven financial calculations.
+- **8 KPI Cards:** Quick overview of important financial indicators.
+- **5 Financial Charts:** Visual representation of financial performance and trends.
+- **Supplementary Analysis:** Owners-Only Return on Equity (ROE) analysis.
+
+### Key Skills Demonstrated
+Financial Statement Analysis | Financial Ratio Analysis | Microsoft Excel | Data Interpretation | Financial Reporting | Corporate Finance
+
 This project presents a three-year financial analysis of **Reliance Industries Limited (RIL)**, one of India's largest diversified business groups.
 
 The objective is to evaluate the company's financial performance, profitability, liquidity, solvency and operational efficiency over three financial years using its published financial statements.
