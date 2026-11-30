@@ -1,3 +1,4 @@
+![Reliance Industries Financial Analysis](assets/project-banner.png)
 # Reliance Industries Limited – Three-Year Financial Analysis
 
 **BBA Finance Project | FY 2022–23 to FY 2024–25**
